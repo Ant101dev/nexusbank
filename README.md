@@ -9,8 +9,7 @@ perspectives: a developer implementing and testing features, and an architect
 considering boundaries, quality requirements, and trade-offs.
 
 > **Project status:** The current materials describe the proposed design and
-> learning roadmap. A runnable NexusBank banking application has not yet been
-> implemented here. This is a learning project, not production banking software.
+> learning roadmap. This is a learning project, not production banking software.
 
 ## What you'll learn
 
